@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "USR-MY23APWQ-576895",
+      "name": "zohaib sarwar",
+      "email": "zohaibrisingstar@gmail.com",
+      "salt": "4a8550a194b70efc4fcbedfd5a22bae1",
+      "passwordHash": "461dcaa1d4e51dfb77f5f157265acb5d88f05625125281452c88e243c121d020098ae0b8ed7c0aa42e0cb8070f5f47db07a956f8432f3eb2ebd16b3d2c15de6f",
+      "status": "REGISTERED",
+      "passkeys": [],
+      "referralCode": "REF-MY23AQ09-3982A8",
+      "referredBy": "",
+      "referredByUserId": "",
+      "referralBalance": 0,
+      "createdAt": "2026-12-24T21:44:41.001Z"
+    },
+    {
+      "id": "USR-MY23FBS3-CB9160",
+      "name": "DEMO",
+      "email": "zstartrader.com@gmail.com",
+      "salt": "2f0948846b89dad69c9070d7ecf073fe",
+      "passwordHash": "493ac8b3b8f24329424eeb33fc484d0f8eac80bfe999cf4a047642036223c66b4c4934bdaa0d5ca37b1509216a8d93a4234efdf012a9972a861f20d9add94b30",
+      "status": "ACTIVE",
+      "passkeys": [
+        {
+          "passkey": "fghnbvczx",
+          "uid": "dfgbvcx",
+          "status": "ACTIVE",
+          "balance": 0,
+          "tier": "100",
+          "createdAt": "2026-12-24T21:48:34.031Z",
+          "ownerUserId": "USR-MY23FBS3-CB9160",
+          "ownerEmail": "zstartrader.com@gmail.com",
+          "vaultId": "VLT-MY23FM8F-20D3C9"
+        }
+      ],
+      "referralCode": "REF-MY23FBVM-85B36B",
+      "referredBy": "",
+      "referredByUserId": "",
+      "referralBalance": 0,
+      "createdAt": "2026-12-24T21:48:15.970Z"
+    }
+  ],
+  "deposits": [],
+  "withdrawals": [],
+  "referralWithdrawals": [],
+  "referralRewards": [],
+  "referralCommissions": [],
+  "vip": [],
+  "passkeyVault": [
+    {
+      "id": "VLT-MY23FM8F-20D3C9",
+      "passkey": "fghnbvczx",
+      "uid": "dfgbvcx",
+      "maxDashboards": 1,
+      "tier": "100",
+      "status": "LIMIT_REACHED",
+      "activations": [
+        {
+          "userId": "USR-MY23FBS3-CB9160",
+          "email": "zstartrader.com@gmail.com",
+          "activatedAt": "2026-12-24T21:48:34.031Z"
+        }
+      ],
+      "createdAt": "2026-12-24T21:48:29.391Z",
+      "copiedAt": "2026-12-24T21:48:30.377Z",
+      "ownerUserId": "USR-MY23FBS3-CB9160",
+      "ownerEmail": "zstartrader.com@gmail.com"
+    }
+  ],
+  "sessions": {
+    "d31b467ff7f81ebb2a8e44d2f277bf1d9264f6e9964cac73e62ac87d7fb339d4": {
+      "userId": "USR-MY23APWQ-576895",
+      "expiresAt": 1800740681017
+    },
+    "995a75822247b9ddf2ff5db5fa5f68fbe29bc142bc6da559b04a95287c6dd5e5": {
+      "userId": "USR-MY23FBS3-CB9160",
+      "expiresAt": 1800740895986
+    }
+  },
+  "settings": {
+    "referralRewardPerVip": 40,
+    "hourlyDemo": {
+      "enabled": false,
+      "lastRunAt": 0,
+      "nextRunAt": 0
+    }
+  },
+  "supportChat": {
+    "USR-MY23APWQ-576895": [
+      {
+        "id": "MSG-MY23C7AB-ABEEAA",
+        "message": "HALLO",
+        "from": "user",
+        "time": 1798148750052,
+        "adminViewedAt": "2026-12-24T21:45:52.187Z"
+      }
+    ],
+    "USR-MY23FBS3-CB9160": [
+      {
+        "id": "MSG-MY23FUI4-062916",
+        "message": "bcvcs",
+        "from": "user",
+        "time": 1798148920108,
+        "adminViewedAt": "2026-12-24T21:48:41.752Z"
+      },
+      {
+        "id": "MSG-MY23G9CY-07690B",
+        "message": "gi",
+        "from": "admin",
+        "time": 1798148939362
+      },
+      {
+        "id": "MSG-MY23GE44-742149",
+        "message": "hgfsdcx",
+        "from": "user",
+        "time": 1798148945524,
+        "adminViewedAt": "2026-12-24T21:49:11.651Z"
+      },
+      {
+        "id": "MSG-MY23GKGC-FA4BC7",
+        "message": "fvczx",
+        "from": "admin",
+        "time": 1798148953740
+      }
+    ]
+  }
+}
